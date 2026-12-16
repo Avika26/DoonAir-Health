@@ -1,0 +1,5 @@
+Data/raw/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
